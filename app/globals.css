@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080d18;
+  color: #f4f7fc;
+  font-family: Arial, sans-serif;
+}
+
+.main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 18px;
+  background: radial-gradient(circle at top, #172b49, #080d18 65%);
+}
+
+.header {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #65aaff;
+}
+
+.language {
+  background: #18263c;
+  border: 1px solid #344966;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.chat {
+  width: 100%;
+  max-width: 760px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 35px 0;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.symbol {
+  width: 65px;
+  height: 65px;
+  margin: auto auto 15px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #65aaff;
+  border-radius: 20px;
+  color: #65aaff;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.intro h1 {
+  font-size: 38px;
+  letter-spacing: 4px;
+}
+
+.intro p {
+  color: #91a5c1;
+  margin-top: 10px;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.message {
+  max-width: 85%;
+  padding: 14px 18px;
+  border-radius: 17px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #24548c;
+}
+
+.message.assistant {
+  align-self: flex-start;
+  background: #17243a;
+  border: 1px solid #293d59;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #344966;
+  border-radius: 20px;
+  background: #111d30;
+}
+
+.input-area textarea {
+  flex: 1;
+  min-height: 45px;
+  max-height: 140px;
+  resize: vertical;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font: inherit;
+  padding: 12px;
+}
+
+.input-area button {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 14px;
+  background: #3688e8;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.input-area button:disabled {
+  opacity: 0.4;
+}
+
+.disclaimer {
+  text-align: center;
+  color: #71839d;
+  font-size: 11px;
+  margin-top: 14px;
+}
+
+.powered-by {
+  margin-top: 12px;
+  text-align: center;
+  color: #68778d;
+  font-size: 10px;
+  letter-spacing: .35px;
+}
+
+.powered-by span {
+  color: #a9c9f3;
+  font-weight: 700;
+}
